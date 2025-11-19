@@ -1,8 +1,9 @@
+# run in https://dbdiagram.io/
 ```dbml
 
 Project Test {
   database_type: 'SQLite',
-  Note: 'Use prisma ORM, Column Type follow Prisma
+  Note: 'Use prisma ORM, Column Type follow Prisma'
 }
 
 Table User {
